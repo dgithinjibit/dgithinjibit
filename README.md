@@ -33,7 +33,7 @@ Rust · REST · GraphQL · gRPC
 Prediction-market application
 Rust · Stellar · TypeScript
 
-05 — Ascendra - 
+05 — Syncsenta - 
 AI education platform for Kenyan CBC
 TypeScript · AI
 
